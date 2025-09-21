@@ -26,6 +26,13 @@ header {
   
 }
 
+header nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style:"|   "
+}
+
+
 
 main {
   display: grid;
