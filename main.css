@@ -51,3 +51,9 @@ main {
   object-fit: cover;
   margin-bottom: 0.5rem;
 }
+
+.store-item span {
+  display: inline-block;
+  margin: 0.2rem 0.5rem;
+  font-weight: bold;
+}
