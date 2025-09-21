@@ -57,3 +57,29 @@ main {
   margin: 0.2rem 0.5rem;
   font-weight: bold;
 }
+
+
+footer {
+  text-align: center;
+  padding: 0.8rem;
+  font-size: 1.0rem;
+}
+
+
+@media (max-width: 1200px) {
+  main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
