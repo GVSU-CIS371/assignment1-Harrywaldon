@@ -23,15 +23,16 @@ header {
   justify-content: space-between; /* Store name left, nav links right */
   align-items: center;
   padding: 1rem 2rem;
+  background-color: #9fe7f5; 
   
 }
 
 header nav ul {
   display: flex;
   gap: 1.5rem;
-  list-style:"|   "
+  list-style:"|   ";
+  font-size: 1.2rem;
 }
-
 
 
 main {
@@ -39,6 +40,7 @@ main {
   grid-template-columns: repeat(4, 1fr); /* 4 items per row */
   gap: 1.5rem; /* Equal spacing between and at edges */
   padding: 1.5rem;
+  background-color: #11395c;
 }
 
 .store-item {
@@ -49,7 +51,7 @@ main {
   align-items: center;
   padding: 1rem;
   text-align: center;
-  
+  background-color: #9fe7f5;
 }
 
 .store-item img {
@@ -70,23 +72,4 @@ footer {
   text-align: center;
   padding: 0.8rem;
   font-size: 1.0rem;
-}
-
-
-@media (max-width: 1200px) {
-  main {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (max-width: 900px) {
-  main {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  main {
-    grid-template-columns: 1fr;
-  }
 }
